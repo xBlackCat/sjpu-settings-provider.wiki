@@ -107,4 +107,4 @@ if there a 'http.port' property is specified in a .properties file the settings 
 To allow return null for a property mark method with @Optional annotation: if a property is not exist a null value will be returned. @Optional annotation can not be used with primitive types of properties.
 
 ### More examples ###
-SettingsProviderExamples
+[SettingsProviderExamples](https://github.com/xBlackCat/sjpu-settings-provider/wiki/SettingsProviderExamples)
