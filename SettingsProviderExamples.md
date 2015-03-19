@@ -10,14 +10,12 @@ host.list=localhost=on;192.168.1.0=off;8.8.8.8=off
 ```java
 
 public interface IOptions{
-@SetOf(Integer.class)
 Set<Integer> getNumbers();
 
-@ListOf(String.class)
 @Delimiter("|")
 List<String> getTexts();
 
-@MapOf(key = String.class, value = Boolean.class, splitter = "=")
+@Splitter("=")
 @Delimiter(";")
 Map<String, Boolean> getHostList();
 }
