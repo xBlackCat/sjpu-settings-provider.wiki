@@ -10,14 +10,14 @@ host.list=localhost=on;192.168.1.0=off;8.8.8.8=off
 ```java
 
 public interface IOptions{
-Set<Integer> getNumbers();
+  Set<Integer> getNumbers();
 
-@Delimiter("|")
-List<String> getTexts();
+  @Delimiter("|")
+  List<String> getTexts();
 
-@Splitter("=")
-@Delimiter(";")
-Map<String, Boolean> getHostList();
+  @Splitter("=")
+  @Delimiter(";")
+  Map<String, Boolean> getHostList();
 }
 ```
 
@@ -54,14 +54,14 @@ target.localcopy.host=localhost
 ```java
 
 public interface ITarget {
-String getHost();
+  String getHost();
 
-@PropertyName("ssl")
-@Default("no")
-boolean useSSL();
+  @PropertyName("ssl")
+  @Default("no")
+  boolean useSSL();
 
-@Default("8080")
-int getPort();
+  @Default("8080")
+  int getPort();
 }
 ```
 
@@ -69,10 +69,10 @@ int getPort();
 ```java
 
 public interface IConnectionSettings {
-int getUpdatePeriod();
+  int getUpdatePeriod();
 
-@GroupField(ITarget.class)
-Map<String, ITarget> getTarget();
+  @GroupField(ITarget.class)
+  Map<String, ITarget> getTarget();
 }
 ```
 
